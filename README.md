@@ -2,6 +2,26 @@
 
 Lecție completă după fișele R1–R13, rescrisă pe capitole, cu definiții, formule și exerciții rezolvate.
 
+## Formule de ținut minte
+
+| Ce | Formula | De reținut |
+|---|---|---|
+| Transformator, tensiuni | **N1/N2 = U1/U2** | raport direct |
+| Transformator, curenți | **N1/N2 = I2/I1** | raport inversat |
+| Transformator, putere | **U1 · I1 = U2 · I2** | P1 = P2 |
+| Valoare maximă | **Umax = 1,41 · Uef** | voltmetrul arată Uef |
+| Mono, valoare medie | **Uo = Umax / π** | π ≈ 3,14 |
+| Mono, tensiune inversă | **Uinv max = Umax** | de la intrare |
+| Punte, valoare medie | **Uo = 2 · Umax / π** | dublă față de mono |
+| Punte, tensiune inversă | **Uinv = Umax / 2** | pe o diodă |
+| Încărcare condensator | **ti = Rd · C** | repede (Rd mică) |
+| Descărcare condensator | **τd = Rs · C** | încet (Rs mare) |
+| Pierdere pe diodă | **≈ 0,6 V** | contează doar la Uo |
+
+> π ≈ 3,14 · 1 µF = 10⁻⁶ F · 1 kΩ = 1000 Ω · 1 s = 1000 ms
+
+---
+
 ## Cuprins
 
 1. [Ce este un redresor (R1)](#1-ce-este-un-redresor-r1)
@@ -15,7 +35,6 @@ Lecție completă după fișele R1–R13, rescrisă pe capitole, cu definiții, 
 9. [Redresorul dublă alternanță în punte (R10)](#9-redresorul-dublă-alternanță-în-punte-r10)
 10. [Parametrii redresorului în punte (R11)](#10-parametrii-redresorului-în-punte-r11)
 11. [Redresorul dublă alternanță cu priză mediană (R13)](#11-redresorul-dublă-alternanță-cu-priză-mediană-r13)
-12. [Toate formulele](#12-toate-formulele)
 
 **Lanțul complet al unei surse de alimentare:**
 
@@ -270,21 +289,3 @@ Deseori puntea apare desenată ca un romb, dar e exact aceeași schemă ca cea d
 
 - **Alternanța a:** conduce **D1**, D2 e blocată.
 - **Alternanța b:** conduce **D2**, D1 e blocată.
-
----
-
-## 12. Toate formulele
-
-| Ce | Formula | De reținut |
-|---|---|---|
-| Transformator, tensiuni | **N1/N2 = U1/U2** | raport direct |
-| Transformator, curenți | **N1/N2 = I2/I1** | raport inversat |
-| Transformator, putere | **U1 · I1 = U2 · I2** | P1 = P2 |
-| Valoare maximă | **Umax = 1,41 · Uef** | voltmetrul arată Uef |
-| Mono, valoare medie | **Uo = Umax / π** | π ≈ 3,14 |
-| Mono, tensiune inversă | **Uinv max = Umax** | de la intrare |
-| Punte, valoare medie | **Uo = 2 · Umax / π** | dublă față de mono |
-| Punte, tensiune inversă | **Uinv = Umax / 2** | pe o diodă |
-| Încărcare condensator | **ti = Rd · C** | repede (Rd mică) |
-| Descărcare condensator | **τd = Rs · C** | încet (Rs mare) |
-| Pierdere pe diodă | **≈ 0,6 V** | contează doar la Uo |
